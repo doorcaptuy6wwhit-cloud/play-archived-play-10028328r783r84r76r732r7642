@@ -1,0 +1,16 @@
+{
+  "name": "play-archived-cli",
+  "version": "1.0.0",
+  "description": "Gestor global de procesos y servidores estilo PM2 con interfaz nativa .EXE para Windows",
+  "main": "index.js",
+  "bin": {
+    "play": "./index.js"
+  },
+  "keywords": [
+    "cli",
+    "pm2",
+    "server-manager",
+    "windows"
+  ],
+  "license": "MIT"
+}
